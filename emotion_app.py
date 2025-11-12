@@ -12,6 +12,11 @@ st.title("🧠 Emotion Journal Analyser")
 st.write("Track your emotional progress through journal entries (AI-powered).")
 st.write("Here to help you understand your emotions, let's get through this together.")
 
+st.markdown(
+    "<span style='color:red'>⚠️ Warning: This app is for educational purposes only and is not a replacement for professional mental health care. AI predictions are not always accurate, so please consult a qualified professional if you have concerns.</span>",
+    unsafe_allow_html=True
+)
+
 entry = st.text_area("**What did you do today and how are you feeling?:**")
 
 if st.button("Analyse Emotion"):
